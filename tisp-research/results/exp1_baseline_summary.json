@@ -1,0 +1,34 @@
+{
+  "simple_sybil": {
+    "multiplier": 1.659,
+    "detection_rate": 1.0,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.889,
+    "fp_rate": 0.05
+  },
+  "reciprocity_inflation": {
+    "multiplier": 2.391,
+    "detection_rate": 1.0,
+    "precision": 0.727,
+    "recall": 1.0,
+    "f1": 0.842,
+    "fp_rate": 0.12
+  },
+  "wash_trading": {
+    "multiplier": 1.95,
+    "detection_rate": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fp_rate": 0.0
+  },
+  "behavioral_mimicry": {
+    "multiplier": 1.57,
+    "detection_rate": 1.0,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "fp_rate": 0.08
+  }
+}

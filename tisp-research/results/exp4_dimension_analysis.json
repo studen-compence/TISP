@@ -1,0 +1,17 @@
+{
+  "single_score": {
+    "multiplier": 3.71,
+    "detection_rate": 1.0,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.889
+  },
+  "multidimensional": {
+    "multiplier": 2.391,
+    "detection_rate": 1.0,
+    "precision": 0.727,
+    "recall": 1.0,
+    "f1": 0.842
+  },
+  "advantage_reduction": 0.356
+}

@@ -1,0 +1,38 @@
+{
+  "simple": {
+    "strategy": "simple_sybil",
+    "detection_rate": 1.0,
+    "multiplier": 1.659,
+    "precision": 0.833,
+    "recall": 1.0,
+    "f1": 0.909,
+    "evasion_rate": 0.0
+  },
+  "medium": {
+    "strategy": "reciprocity_inflation",
+    "detection_rate": 1.0,
+    "multiplier": 2.391,
+    "precision": 0.714,
+    "recall": 1.0,
+    "f1": 0.833,
+    "evasion_rate": 0.0
+  },
+  "high": {
+    "strategy": "behavioral_mimicry",
+    "detection_rate": 1.0,
+    "multiplier": 1.57,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "evasion_rate": 0.0
+  },
+  "shill": {
+    "strategy": "shill_ring",
+    "detection_rate": 1.0,
+    "multiplier": 1.77,
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.75,
+    "evasion_rate": 0.0
+  }
+}

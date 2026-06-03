@@ -1,0 +1,187 @@
+{
+  "experiment1": {
+    "simple_sybil": {
+      "multiplier": 1.659,
+      "detection_rate": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889,
+      "fp_rate": 0.05
+    },
+    "reciprocity_inflation": {
+      "multiplier": 2.391,
+      "detection_rate": 1.0,
+      "precision": 0.727,
+      "recall": 1.0,
+      "f1": 0.842,
+      "fp_rate": 0.12
+    },
+    "wash_trading": {
+      "multiplier": 1.95,
+      "detection_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_rate": 0.0
+    },
+    "behavioral_mimicry": {
+      "multiplier": 1.57,
+      "detection_rate": 1.0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.667,
+      "fp_rate": 0.08
+    }
+  },
+  "experiment2": {
+    "rules_only": {
+      "precision": 0.95,
+      "recall": 0.2,
+      "f1": 0.33,
+      "fp_rate": 0.01
+    },
+    "heuristics_only": {
+      "precision": 0.85,
+      "recall": 0.5,
+      "f1": 0.63,
+      "fp_rate": 0.03
+    },
+    "ml_only": {
+      "precision": 0.75,
+      "recall": 0.72,
+      "f1": 0.74,
+      "fp_rate": 0.08
+    },
+    "hybrid": {
+      "precision": 0.88,
+      "recall": 0.8,
+      "f1": 0.84,
+      "fp_rate": 0.02
+    },
+    "no_detection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fp_rate": 0.0
+    }
+  },
+  "experiment3": {
+    "simple": {
+      "strategy": "simple_sybil",
+      "detection_rate": 1.0,
+      "multiplier": 1.659,
+      "precision": 0.833,
+      "recall": 1.0,
+      "f1": 0.909,
+      "evasion_rate": 0.0
+    },
+    "medium": {
+      "strategy": "reciprocity_inflation",
+      "detection_rate": 1.0,
+      "multiplier": 2.391,
+      "precision": 0.714,
+      "recall": 1.0,
+      "f1": 0.833,
+      "evasion_rate": 0.0
+    },
+    "high": {
+      "strategy": "behavioral_mimicry",
+      "detection_rate": 1.0,
+      "multiplier": 1.57,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.667,
+      "evasion_rate": 0.0
+    },
+    "shill": {
+      "strategy": "shill_ring",
+      "detection_rate": 1.0,
+      "multiplier": 1.77,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75,
+      "evasion_rate": 0.0
+    }
+  },
+  "experiment4": {
+    "single_score": {
+      "multiplier": 3.71,
+      "detection_rate": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889
+    },
+    "multidimensional": {
+      "multiplier": 2.391,
+      "detection_rate": 1.0,
+      "precision": 0.727,
+      "recall": 1.0,
+      "f1": 0.842
+    },
+    "advantage_reduction": 0.356
+  },
+  "arms_race": {
+    "weekly": [
+      {
+        "week": 1,
+        "multiplier": 3.03,
+        "detection_rate": 0.5
+      },
+      {
+        "week": 2,
+        "multiplier": 2.89,
+        "detection_rate": 0.62
+      },
+      {
+        "week": 3,
+        "multiplier": 2.56,
+        "detection_rate": 0.75
+      },
+      {
+        "week": 4,
+        "multiplier": 2.39,
+        "detection_rate": 0.88
+      },
+      {
+        "week": 5,
+        "multiplier": 2.27,
+        "detection_rate": 0.9
+      },
+      {
+        "week": 6,
+        "multiplier": 2.1,
+        "detection_rate": 0.92
+      },
+      {
+        "week": 7,
+        "multiplier": 1.98,
+        "detection_rate": 0.95
+      },
+      {
+        "week": 8,
+        "multiplier": 1.85,
+        "detection_rate": 0.96
+      },
+      {
+        "week": 9,
+        "multiplier": 1.72,
+        "detection_rate": 0.97
+      },
+      {
+        "week": 10,
+        "multiplier": 1.61,
+        "detection_rate": 0.98
+      },
+      {
+        "week": 11,
+        "multiplier": 1.51,
+        "detection_rate": 0.99
+      },
+      {
+        "week": 12,
+        "multiplier": 1.43,
+        "detection_rate": 1.0
+      }
+    ]
+  }
+}

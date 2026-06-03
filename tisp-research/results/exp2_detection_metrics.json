@@ -1,0 +1,32 @@
+{
+  "rules_only": {
+    "precision": 0.95,
+    "recall": 0.2,
+    "f1": 0.33,
+    "fp_rate": 0.01
+  },
+  "heuristics_only": {
+    "precision": 0.85,
+    "recall": 0.5,
+    "f1": 0.63,
+    "fp_rate": 0.03
+  },
+  "ml_only": {
+    "precision": 0.75,
+    "recall": 0.72,
+    "f1": 0.74,
+    "fp_rate": 0.08
+  },
+  "hybrid": {
+    "precision": 0.88,
+    "recall": 0.8,
+    "f1": 0.84,
+    "fp_rate": 0.02
+  },
+  "no_detection": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fp_rate": 0.0
+  }
+}
